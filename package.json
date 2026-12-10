@@ -27,7 +27,7 @@
     "light-bolt11-decoder": "^3.2.0",
     "mysql2": "^3.24.6",
     "tsx": "^4.23.15",
-    "ws": "^8.22.2"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
